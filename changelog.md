@@ -1,3 +1,8 @@
+# v1.0.4
+
+- Updated to 2.2091
+- Wow I'm so good with changelogs, look at me !
+
 # v1.0.3
 
 - Updated to 2.2081
